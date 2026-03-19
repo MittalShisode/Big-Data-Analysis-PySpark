@@ -1,2 +1,1 @@
-# Big-Data-Analysis-PySpark
-Big Data Analysis project using PySpark on Global Superstore dataset
+Task 1 Big Data
